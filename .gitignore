@@ -1,0 +1,32 @@
+# Python / Django
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.sqlite3
+
+# Virtual environments
+server/venv/
+
+# Node / React
+client/node_modules/
+client/dist/
+client/.vite/
+
+# Environment & secrets
+server/.env
+.env
+
+# IDE / OS
+.vscode/
+*.code-workspace
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local media uploads (not tracked)
+server/media/
+
+
